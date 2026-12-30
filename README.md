@@ -2,11 +2,11 @@
 
 为游戏 MOD 准备的低面数 2020 款 GLC 模型。
 
-**[下载优化版 · 94.8 MiB](https://github.com/Deepsleep114/glc-2020-mod/releases/download/r01/GLC2020-Mod-LOD0-R01.zip)**　·　[高精度原版](https://github.com/Deepsleep114/glc-2020-mod/releases/tag/high-poly)　·　[360° 视频](media/GLC2020-360.mp4)　·　[使用许可](#许可)
+**[下载优化版 · 94.8 MiB](https://github.com/Deepsleep114/glc-2020-mod/releases/download/r01/GLC2020-Mod-LOD0-R01.zip)**　·　[高精度原版](https://github.com/Deepsleep114/glc-2020-high-poly)　·　[360° 视频](media/GLC2020-360.mp4)　·　[使用许可](#许可)
 
 ![银色 GLC 前侧视图](images/01-front.jpg)
 
-如果你觉得这一版的细节还不够，仓库里还有一份 [高精度原版](https://github.com/Deepsleep114/glc-2020-mod/releases/tag/high-poly)，约 252 万个三角面，适合近距离渲染或自行减面。[查看高精度版介绍](HIGH-POLY.md)
+如果你觉得这一版的细节还不够，可以看看我单独发布的 [高精度原版](https://github.com/Deepsleep114/glc-2020-high-poly)。原版约有 252 万个三角面，适合近距离渲染或自行减面。[下载高精度版](https://github.com/Deepsleep114/glc-2020-high-poly/releases/download/v1.0.0/GLC2020-High-Poly.zip)
 
 ## 360° 环绕
 
