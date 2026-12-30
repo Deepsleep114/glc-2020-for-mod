@@ -1,0 +1,103 @@
+﻿source_name,new_name,position_or_role,parent,triangles,uv_layers,materials,node_type,vertices,collection,uv_names,origin_X_m,origin_Y_m,origin_Z_m
+Body,Body_Hardware,门铰链与锁扣,GLC2020,7683,2,EXT_Paint_Metallic | TRIM_Chrome,MESH,4056,01_BODY,UVChannel_1 | UVChannel_1.001,5.96e-07,0.115307629,0.778404891
+Body,Body_Seals,车门和尾门密封条,GLC2020,15810,2,TRIM_Rubber,MESH,7909,01_BODY,UVChannel_1 | UVChannel_1.001,2.38e-07,0.609828591,0.981056392
+Body,Body_Shell,车身主体、车顶和侧围,GLC2020,52612,2,EXT_Paint_Metallic | TRIM_BlackABS | EXT_Underbody | TRIM_Metal_Dark | TRIM_Aluminium | TRIM_Chrome,MESH,27756,01_BODY,UVChannel_1 | UVChannel_1.001,4.77e-07,-0.048323274,0.961548179
+Body,Bumper_Front,前保险杠和下饰件,GLC2020,28820,2,EXT_Paint_Metallic | TRIM_BlackABS | TRIM_Chrome,MESH,15371,01_BODY,UVChannel_1 | UVChannel_1.001,1.79e-07,-2.022421241,0.582946151
+Body,Bumper_Rear,后保险杠和下饰件,GLC2020,19631,2,EXT_Paint_Metallic | TRIM_BlackABS | TRIM_Chrome | TRIM_Metal_Dark,MESH,10248,01_BODY,UVChannel_1 | UVChannel_1.001,-1.79e-07,1.969316721,0.571534544
+Body,Fender_Front_L,左前翼子板,GLC2020,4528,2,EXT_Paint_Metallic,MESH,2337,01_BODY,UVChannel_1 | UVChannel_1.001,0.840160459,-1.295660138,0.755877808
+Body,Fender_Front_R,右前翼子板,GLC2020,4528,2,EXT_Paint_Metallic,MESH,2337,01_BODY,UVChannel_1 | UVChannel_1.001,-0.840159237,-1.295660377,0.75587751
+Body,Front_Star,中网车标及透明护罩,GLC2020,9822,2,TRIM_Chrome | TRIM_Metal_Dark | GLS_Radar_Cover,MESH,4990,01_BODY,UVChannel_1 | UVChannel_1.001,6.26e-07,-2.301616549,0.742004812
+Grille,Grille_Mesh,进气格栅实孔网芯,GLC2020,114808,1,EXT_Grille_ABS,MESH,79758,01_BODY,UVChannel_1,2.38e-07,-2.168300729,0.61919497
+Body,Grille_Surround,中网框架、横条和内衬,GLC2020,15137,2,EXT_Paint_Metallic | TRIM_Metal_Dark | TRIM_BlackABS,MESH,8145,01_BODY,UVChannel_1 | UVChannel_1.001,1.401e-06,-2.213603854,0.74081555
+Body,Hood,机盖,GLC2020,13470,2,EXT_Paint_Metallic,MESH,6784,01_BODY,UVChannel_1 | UVChannel_1.001,5.07e-07,-1.59580338,0.991978705
+Body001,Hood_Badge,机盖徽章,Hood,224,1,EXT_Enamel_Badge,MESH,121,01_BODY,UVChannel_1,-3.2796e-05,-2.183856249,0.928865194
+Body,Plate_Front,前车牌,GLC2020,344,2,EXT_Plate,MESH,186,01_BODY,UVChannel_1 | UVChannel_1.001,7.45e-07,-2.322333217,0.523289755
+Body,RunningBoard_L,左侧踏板,GLC2020,3811,2,TRIM_BlackABS | TRIM_Chrome,MESH,2099,01_BODY,UVChannel_1 | UVChannel_1.001,0.889029145,-0.072918534,0.349557981
+Body,RunningBoard_R,右侧踏板,GLC2020,3485,2,TRIM_BlackABS | TRIM_Chrome,MESH,1936,01_BODY,UVChannel_1 | UVChannel_1.001,-0.889028609,-0.072918713,0.349557951
+DoorFrLeft,Door_FL,左前车门和内饰板,GLC2020,33025,5,EXT_Paint_Metallic | INT_Plastic_Graphite | INT_Leather_Saddle | TRIM_Aluminium | INT_Brushed_Metal | TRIM_Chrome | INT_Leather_Black | INT_Vent_Grid | INT_Speaker | INT_Stitch | INT_Controls | TRIM_BlackABS | TRIM_Rubber | TRIM_Metal_Dark,MESH,17328,02_DOORS,UVChannel_1 | UVChannel_2 | UVChannel_3 | UVChannel_4 | UVChannel_5,0.754136205,-0.251081377,0.946168944
+DoorFrRight,Door_FR,右前车门和内饰板,GLC2020,26472,5,EXT_Paint_Metallic | INT_Plastic_Graphite | TRIM_Metal_Dark | TRIM_Chrome | INT_Leather_Black | INT_Leather_Saddle | TRIM_Aluminium | INT_Vent_Grid | INT_Stitch | INT_Controls | TRIM_BlackABS | INT_Speaker | INT_Brushed_Metal | TRIM_Rubber,MESH,13928,02_DOORS,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002 | UVChannel_1.003,-0.754135996,-0.25108102,0.946168542
+DoorRearLeft,Door_RL,左后车门和内饰板,GLC2020,23493,4,EXT_Paint_Metallic | TRIM_Metal_Dark | INT_Plastic_Graphite | INT_Leather_Black | INT_Leather_Saddle | TRIM_Aluminium | INT_Speaker | INT_Brushed_Metal | TRIM_Chrome | INT_Stitch | INT_Controls | TRIM_Rubber,MESH,12311,02_DOORS,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002,0.759698033,0.744493663,0.95100078
+DoorRearRight,Door_RR,右后车门和内饰板,GLC2020,25626,4,EXT_Paint_Metallic | TRIM_Metal_Dark | INT_Plastic_Graphite | INT_Leather_Black | INT_Leather_Saddle | TRIM_Aluminium | INT_Speaker | INT_Brushed_Metal | TRIM_Chrome | INT_Stitch | INT_Controls | TRIM_Rubber,MESH,13375,02_DOORS,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002,-0.759698331,0.744493902,0.951000586
+DoorFrLeft,Mirror_FL,左前外后视镜和转向灯,Door_FL,6390,5,TRIM_BlackABS | GLS_Mirror | EXT_Paint_Metallic | INT_Plastic_Graphite | TRIM_Chrome | LGT_Reflector | GLS_Lamp_Clear,MESH,3386,02_DOORS,UVChannel_1 | UVChannel_2 | UVChannel_3 | UVChannel_4 | UVChannel_5,0.936493605,-0.567353114,1.161265075
+DoorFrRight,Mirror_FR,右前外后视镜和转向灯,Door_FR,6149,5,TRIM_BlackABS | GLS_Mirror | EXT_Paint_Metallic | INT_Plastic_Graphite | TRIM_Chrome | LGT_Reflector | GLS_Lamp_Clear,MESH,3263,02_DOORS,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002 | UVChannel_1.003,-0.936493486,-0.567352653,1.161264777
+BackDoor,Plate_Rear,后车牌,Tailgate,151,2,EXT_Plate,MESH,89,02_DOORS,UVChannel_1 | UVChannel_1.001,-6.56e-07,2.185157299,0.951261997
+BackDoor,Tailgate,尾门总成,GLC2020,21735,2,EXT_Underbody | TRIM_BlackABS | TRIM_Chrome | TRIM_Metal_Dark | EXT_Paint_Metallic | INT_Headliner,MESH,11557,02_DOORS,UVChannel_1 | UVChannel_1.001,4.77e-07,1.946176052,1.107022345
+BackDoor,Tailgate_Letters,尾门车型铭牌,Tailgate,6189,2,TRIM_Chrome,MESH,3292,02_DOORS,UVChannel_1 | UVChannel_1.001,0.004560202,2.149115086,1.096511066
+RearDoor,Tailgate_Star,尾门车标,Tailgate,2184,1,TRIM_Chrome,MESH,1177,02_DOORS,UVChannel_1,0.000438493,2.19559741,1.116609216
+DoorFrLeft,Glass_Door_FL,左前车门玻璃,Door_FL,548,5,GLS_Door_Tinted,MESH,276,03_GLASS,UVChannel_1 | UVChannel_2 | UVChannel_3 | UVChannel_4 | UVChannel_5,0.711665362,-0.154116839,1.304312944
+DoorFrRight,Glass_Door_FR,右前车门玻璃,Door_FR,548,5,GLS_Door_Tinted,MESH,276,03_GLASS,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002 | UVChannel_1.003,-0.711665571,-0.15411669,1.304312646
+DoorRearLeft,Glass_Door_RL,左后车门玻璃,Door_RL,626,4,GLS_Door_Tinted,MESH,315,03_GLASS,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002,0.702465385,0.781327546,1.331380248
+DoorRearRight,Glass_Door_RR,右后车门玻璃,Door_RR,626,4,GLS_Door_Tinted,MESH,315,03_GLASS,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002,-0.702465624,0.781327784,1.331380308
+Body,Glass_Quarter_L,左后侧固定窗,GLC2020,640,2,GLS_Windscreen_Inner | GLS_Masked_Outer,MESH,341,03_GLASS,UVChannel_1 | UVChannel_1.001,0.685794443,1.432938159,1.327135324
+Body,Glass_Quarter_R,右后侧固定窗,GLC2020,641,2,GLS_Windscreen_Inner | GLS_Masked_Outer,MESH,341,03_GLASS,UVChannel_1 | UVChannel_1.001,-0.685794592,1.43293798,1.327135086
+Body,Glass_Roof,全景天窗,GLC2020,4912,2,GLS_Panorama,MESH,2460,03_GLASS,UVChannel_1 | UVChannel_1.001,-1.49e-07,0.511838675,1.577349544
+Dash,Glass_Screen,中控屏透明面板,Center_Screen,212,5,GLS_Display,MESH,118,03_GLASS,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002 | UVChannel_1.003,-2.46e-07,-0.524916828,1.100051105
+BackDoor,Glass_Tailgate,后挡玻璃内外层,Tailgate,3416,2,GLS_Rear_Inner | GLS_Masked_Outer,MESH,1788,03_GLASS,UVChannel_1 | UVChannel_1.001,-9.83e-07,1.962266386,1.31095165
+Body,Glass_Windscreen,前挡风玻璃内外层,GLC2020,3568,2,GLS_Windscreen_Inner | GLS_Masked_Outer,MESH,1846,03_GLASS,UVChannel_1 | UVChannel_1.001,3.28e-07,-0.646848679,1.28528589
+Headlights,Headlamp_Cover_L,左前灯外罩,Headlamp_L,2546,1,GLS_Lamp_Clear,MESH,1275,04_LIGHTS,UVChannel_1,0.717328101,-1.984587312,0.819002151
+Headlights,Headlamp_Cover_R,右前灯外罩,Headlamp_R,2546,1,GLS_Lamp_Clear,MESH,1275,04_LIGHTS,UVChannel_1,-0.717326999,-1.984587669,0.819001943
+Headlights,Headlamp_L,左前灯灯腔,GLC2020,8766,1,LGT_Housing | LGT_Lens_Signature | TRIM_Chrome | GLS_Lamp_Clear | LGT_White_LED | LGT_Projector,MESH,4807,04_LIGHTS,UVChannel_1,0.714335382,-1.958032608,0.818456888
+Headlights,Headlamp_R,右前灯灯腔,GLC2020,8895,1,LGT_Housing | LGT_Lens_Signature | TRIM_Chrome | GLS_Lamp_Clear | LGT_White_LED | LGT_Projector,MESH,4873,04_LIGHTS,UVChannel_1,-0.714334369,-1.958032966,0.81845665
+Body,Rear_Reflectors,后反光灯,GLC2020,1296,2,LGT_Reflector | GLS_Lamp_Ruby,MESH,672,04_LIGHTS,UVChannel_1 | UVChannel_1.001,-1.79e-07,2.216172814,0.545146346
+BackDoor,Tailgate_Lamp_L,左尾门内侧尾灯,Tailgate,6096,2,TRIM_BlackABS | TRIM_Chrome | LGT_Reflector | LGT_White_LED | LGT_Red_LED | GLS_Lamp_Ruby,MESH,3412,04_LIGHTS,UVChannel_1 | UVChannel_1.001,0.518629432,2.132172465,0.965584338
+BackDoor,Tailgate_Lamp_R,右尾门内侧尾灯,Tailgate,6093,2,TRIM_BlackABS | TRIM_Chrome | LGT_Reflector | LGT_White_LED | LGT_Red_LED | GLS_Lamp_Ruby,MESH,3410,04_LIGHTS,UVChannel_1 | UVChannel_1.001,-0.518630028,2.132171988,0.96558404
+BackDoor,Tailgate_StopLamp,高位制动灯,Tailgate,2682,2,GLS_Lamp_Ruby,MESH,1383,04_LIGHTS,UVChannel_1 | UVChannel_1.001,-1.699e-06,1.834398806,1.488340378
+Taillights,Taillamp_Glass_L,左外侧尾灯罩,Taillamp_L,3439,1,GLS_Lamp_Clear | GLS_Lamp_Ruby,MESH,1810,04_LIGHTS,UVChannel_1,0.749379218,1.990135133,0.960342765
+Taillights,Taillamp_Glass_R,右外侧尾灯罩,Taillamp_R,3454,1,GLS_Lamp_Clear | GLS_Lamp_Ruby,MESH,1818,04_LIGHTS,UVChannel_1,-0.749378622,1.990133941,0.960342318
+Taillights,Taillamp_L,左外侧尾灯灯腔,GLC2020,7005,1,TRIM_BlackABS | LGT_Reflector | LGT_Red_LED | TRIM_Chrome | LGT_White_LED,MESH,4009,04_LIGHTS,UVChannel_1,0.747433841,1.957362294,0.960045427
+Taillights,Taillamp_R,右外侧尾灯灯腔,GLC2020,7218,1,TRIM_BlackABS | LGT_Reflector | LGT_Red_LED | TRIM_Chrome | LGT_White_LED,MESH,4115,04_LIGHTS,UVChannel_1,-0.747433245,1.957361221,0.96004501
+Interior,Cabin_Carpets,地毯和行李厢铺装,GLC2020,5772,3,INT_Carpet,MESH,3128,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001,-1.79e-07,0.546729088,0.675948247
+Dash,Center_Screen,中控导航屏静态底图,GLC2020,212,5,INT_Display_Static,MESH,118,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002 | UVChannel_1.003,-1.79e-07,-0.527853459,1.099717319
+Dash,Climate_Display,空调控制面板,GLC2020,556,5,INT_Display_Static,MESH,294,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002 | UVChannel_1.003,1.5e-08,-0.44676432,0.912698507
+Dash,Column_Switches,转向柱固定拨杆,GLC2020,4496,5,TRIM_BlackABS | INT_Controls,MESH,2328,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002 | UVChannel_1.003,0.369999975,-0.452663928,1.007867873
+Dash,Dashboard,仪表台、中控台、按键和出风口,GLC2020,69057,5,INT_Leather_Black | INT_Vent_Grid | TRIM_BlackABS | TRIM_Chrome | INT_Satin_Metal | EXT_Underbody | TRIM_Metal_Dark | INT_Stitch | TRIM_Rubber | INT_Controls | INT_Brushed_Metal | INT_Wood,MESH,39164,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002 | UVChannel_1.003,-1.49e-07,-0.303976238,0.774545461
+Interior,Headliner,顶棚及内衬,GLC2020,9731,3,INT_Headliner,MESH,5168,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001,-1.49e-07,0.545490921,1.286346018
+Dash,Instrument_Cluster,驾驶仪表静态底图,GLC2020,20,5,INT_Display_Static,MESH,14,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002 | UVChannel_1.003,0.37000002,-0.590337783,1.035580337
+Interior,Interior_Trim,内饰、脚舱与顶饰件,GLC2020,25121,3,TRIM_BlackABS | TRIM_Chrome | TRIM_Rubber | GLS_Cabin_Lights | EXT_Paint_Metallic | TRIM_Metal_Dark | INT_Leather_Black | INT_Controls,MESH,14197,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001,-1.79e-07,0.601035893,0.947156787
+Interior,Rearview_Mirror,中央后视镜,GLC2020,2877,3,TRIM_BlackABS | GLS_Mirror,MESH,1500,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001,-2.68e-07,-0.41557993,1.416439056
+Seats,Seat_Front_L,左前排座椅与头枕,GLC2020,23400,3,TRIM_BlackABS | TRIM_Chrome | INT_Leather_Saddle | INT_Buckle | INT_Leather_Black | TRIM_Metal_Dark | INT_Stitch | INT_Seat_Perforated,MESH,12358,05_INTERIOR,UVChannel_1 | UVChannel_1.001 | UVChannel_1.002,0.380994186,0.074416965,0.891829818
+Seats,Seat_Front_R,右前排座椅与头枕,GLC2020,23252,3,TRIM_BlackABS | TRIM_Chrome | INT_Leather_Saddle | INT_Buckle | INT_Leather_Black | TRIM_Metal_Dark | INT_Stitch | INT_Seat_Perforated,MESH,12283,05_INTERIOR,UVChannel_1 | UVChannel_1.001 | UVChannel_1.002,-0.386327654,0.074417263,0.891829669
+Interior,Seatbelts,安全带,GLC2020,774,3,INT_Seatbelt,MESH,432,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001,-1.79e-07,0.237291023,0.856125221
+Seats,Seats_Rear,后排座椅与头枕,GLC2020,37198,3,TRIM_BlackABS | INT_Leather_Saddle | INT_Carpet | INT_Seatbelt | EXT_Paint_Metallic | INT_Stitch | INT_Buckle | INT_Seat_Perforated,MESH,19680,05_INTERIOR,UVChannel_1 | UVChannel_1.001 | UVChannel_1.002,6e-08,0.936065614,0.849627867
+SteeringWheel,SteeringWheel,左舵方向盘与按键,Column_Axis,33170,4,TRIM_BlackABS | INT_Airbag | TRIM_Aluminium | INT_Satin_Metal | TRIM_Metal_Dark | TRIM_Chrome | INT_Leather_Black | INT_Grip_Perforated | INT_Controls | INT_Stitch_Wheel,MESH,17116,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002,0.369999937,-0.396950518,0.980366978
+Dash,Steering_Column,转向柱固定护罩,GLC2020,1312,5,TRIM_BlackABS,MESH,672,05_INTERIOR,UVChannel_1 | UVChannel_2 | UVChannel_1.001 | UVChannel_1.002 | UVChannel_1.003,0.370000243,-0.536650446,0.921691301
+Undercarriage,Exhaust,排气尾段,GLC2020,1201,1,TRIM_Aluminium,MESH,608,06_CHASSIS,UVChannel_1,-2.38e-07,1.936161399,0.26619634
+Undercarriage,Suspension_Links,悬挂连杆,GLC2020,800,1,TRIM_BlackABS,MESH,480,06_CHASSIS,UVChannel_1,3.87e-07,-0.069886506,0.407269344
+Undercarriage,Underbody,底盘与轮拱内衬,GLC2020,5023,1,TRIM_BlackABS,MESH,2580,06_CHASSIS,UVChannel_1,3.58e-07,-0.083568931,0.52131974
+Undercarriage,Wheelhouse_Hardware,轮罩紧固件,GLC2020,336,1,TRIM_BlackABS,MESH,188,06_CHASSIS,UVChannel_1,5.07e-07,-1.077556849,0.361749858
+WheelFrLeft,FL_BrakeDisc,左前刹车盘,CTRL_FL_Roll,1476,1,BRK_Rotor_Steel,MESH,756,FL,UVChannel_1,0.812024206,-1.497935176,0.363283575
+BrakeFrLeft,FL_Caliper,左前卡钳和刹车片,CTRL_FL_Steer,7825,1,BRK_Chrome | WHL_Trim | BRK_Caliper_Gray,MESH,3963,FL,UVChannel_1,0.812024206,-1.497935176,0.363283575
+WheelFrLeft,FL_CapBase,左前轮标底座,CTRL_FL_Roll,102,1,EXT_Enamel_Badge,MESH,56,FL,UVChannel_1,0.812024206,-1.497935176,0.363283575
+WheelFrLeft001,FL_CenterCap,左前轮标,CTRL_FL_Roll,2624,1,WHL_Star_Enamel,MESH,1343,FL,UVChannel_1,0.812024206,-1.497935176,0.363283575
+WheelFrLeft,FL_Rim,左前原装轮毂、轮辐及紧固件,CTRL_FL_Roll,20094,1,WHL_Graphite | WHL_Trim | WHL_Machined_Face,MESH,10442,FL,UVChannel_1,0.812024206,-1.497935176,0.363283575
+WheelFrLeft,FL_Tire,左前轮胎,CTRL_FL_Roll,3312,1,WHL_Tyre,MESH,1680,FL,UVChannel_1,0.812024206,-1.497935176,0.363283575
+Undercarriage,FL_Upright,左前轮端背板,CTRL_FL_Steer,458,1,TRIM_BlackABS,MESH,236,FL,UVChannel_1,0.812024206,-1.497935176,0.363283575
+WheelFrRight,FR_BrakeDisc,右前刹车盘,CTRL_FR_Roll,1476,1,BRK_Rotor_Steel,MESH,756,FR,UVChannel_1,-0.812054425,-1.497151077,0.363312557
+BrakeFrRight,FR_Caliper,右前卡钳和刹车片,CTRL_FR_Steer,7843,1,BRK_Chrome | WHL_Trim | BRK_Caliper_Gray,MESH,3973,FR,UVChannel_1,-0.812054425,-1.497151077,0.363312557
+WheelFrRight,FR_CapBase,右前轮标底座,CTRL_FR_Roll,102,1,EXT_Enamel_Badge,MESH,56,FR,UVChannel_1,-0.812054425,-1.497151077,0.363312557
+WheelFrLeft004,FR_CenterCap,右前轮标,CTRL_FR_Roll,2624,1,WHL_Star_Enamel,MESH,1343,FR,UVChannel_1,-0.812054425,-1.497151077,0.363312557
+WheelFrRight,FR_Rim,右前原装轮毂、轮辐及紧固件,CTRL_FR_Roll,20094,1,WHL_Graphite | WHL_Trim | WHL_Machined_Face,MESH,10442,FR,UVChannel_1,-0.812054425,-1.497151077,0.363312557
+WheelFrRight,FR_Tire,右前轮胎,CTRL_FR_Roll,3312,1,WHL_Tyre,MESH,1680,FR,UVChannel_1,-0.812054425,-1.497151077,0.363312557
+Undercarriage,FR_Upright,右前轮端背板,CTRL_FR_Steer,458,1,TRIM_BlackABS,MESH,236,FR,UVChannel_1,-0.812054425,-1.497151077,0.363312557
+WheelRearLeft,RL_BrakeDisc,左后刹车盘,CTRL_RL_Roll,1476,1,BRK_Rotor_Steel,MESH,756,RL,UVChannel_1,0.812078327,1.357654095,0.363283724
+BrakeRearLeft,RL_Caliper,左后卡钳和刹车片,GLC2020,2770,1,BRK_Caliper_Gray | WHL_Trim,MESH,1425,RL,UVChannel_1,0.812078327,1.357654095,0.363283724
+WheelRearLeft,RL_CapBase,左后轮标底座,CTRL_RL_Roll,102,1,EXT_Enamel_Badge,MESH,56,RL,UVChannel_1,0.812078327,1.357654095,0.363283724
+WheelFrLeft002,RL_CenterCap,左后轮标,CTRL_RL_Roll,2624,1,WHL_Star_Enamel,MESH,1343,RL,UVChannel_1,0.812078327,1.357654095,0.363283724
+WheelRearLeft,RL_Rim,左后原装轮毂、轮辐及紧固件,CTRL_RL_Roll,20094,1,WHL_Graphite | WHL_Trim | WHL_Machined_Face,MESH,10440,RL,UVChannel_1,0.812078327,1.357654095,0.363283724
+WheelRearLeft,RL_Tire,左后轮胎,CTRL_RL_Roll,3312,1,WHL_Tyre,MESH,1680,RL,UVChannel_1,0.812078327,1.357654095,0.363283724
+Undercarriage,RL_Upright,左后轮端背板,GLC2020,458,1,TRIM_BlackABS,MESH,236,RL,UVChannel_1,0.812078327,1.357654095,0.363283724
+WheelRearRight,RR_BrakeDisc,右后刹车盘,CTRL_RR_Roll,1476,1,BRK_Rotor_Steel,MESH,756,RR,UVChannel_1,-0.812054425,1.358438075,0.363312557
+BrakeRearRight,RR_Caliper,右后卡钳和刹车片,GLC2020,2774,1,BRK_Caliper_Gray | WHL_Trim,MESH,1427,RR,UVChannel_1,-0.812054425,1.358438075,0.363312557
+WheelRearRight,RR_CapBase,右后轮标底座,CTRL_RR_Roll,102,1,EXT_Enamel_Badge,MESH,56,RR,UVChannel_1,-0.812054425,1.358438075,0.363312557
+WheelFrLeft003,RR_CenterCap,右后轮标,CTRL_RR_Roll,2624,1,WHL_Star_Enamel,MESH,1343,RR,UVChannel_1,-0.812054425,1.358438075,0.363312557
+WheelRearRight,RR_Rim,右后原装轮毂、轮辐及紧固件,CTRL_RR_Roll,20094,1,WHL_Graphite | WHL_Trim | WHL_Machined_Face,MESH,10442,RR,UVChannel_1,-0.812054425,1.358438075,0.363312557
+WheelRearRight,RR_Tire,右后轮胎,CTRL_RR_Roll,3312,1,WHL_Tyre,MESH,1680,RR,UVChannel_1,-0.812054425,1.358438075,0.363312557
+Undercarriage,RR_Upright,右后轮端背板,GLC2020,458,1,TRIM_BlackABS,MESH,236,RR,UVChannel_1,-0.812054425,1.358438075,0.363312557
+,GLC2020,原车世界坐标基准,,0,0,,EMPTY,0,00_DATUM,,0,0,0
+,Column_Axis,转向柱基准，倾角 20°,GLC2020,0,0,,EMPTY,0,05_INTERIOR,,0.369999937,-0.396950518,0.980366978
+,CTRL_FL_Roll,左前轮滚动轴,CTRL_FL_Steer,0,0,,EMPTY,0,FL,,0.8120242059,-1.4979351759,0.3632835746
+,CTRL_FL_Steer,左前轮转向轴,GLC2020,0,0,,EMPTY,0,FL,,0.8120242059,-1.4979351759,0.3632835746
+,CTRL_FR_Roll,右前轮滚动轴,CTRL_FR_Steer,0,0,,EMPTY,0,FR,,-0.8120544255,-1.4971510768,0.3633125573
+,CTRL_FR_Steer,右前轮转向轴,GLC2020,0,0,,EMPTY,0,FR,,-0.8120544255,-1.4971510768,0.3633125573
+,CTRL_RL_Roll,左后轮滚动轴,GLC2020,0,0,,EMPTY,0,RL,,0.8120783269,1.3576540947,0.3632837236
+,CTRL_RR_Roll,右后轮滚动轴,GLC2020,0,0,,EMPTY,0,RR,,-0.8120544255,1.3584380746,0.3633125573

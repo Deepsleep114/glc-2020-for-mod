@@ -1,0 +1,55 @@
+﻿original_material,material,base_rgb_linear,metallic,roughness,opacity_fallback,base_sRGB,normal_OpenGL,normal_strength,roughness_map,opacity_map,source_maps,integration_note
+WheelBrakeCaliper-9,BRK_Caliper_Gray,0.216 0.229 0.235,0.68,0.345,1,,,,,,,检查目标渲染器颜色与高光
+WheelChrome-9,BRK_Chrome,0.65 0.67 0.68,0.99,0.17,1,,,,,,,检查目标渲染器颜色与高光
+WheelBrakeDisk-9,BRK_Rotor_Steel,0.295 0.306 0.32,0.84,0.345,1,,WheelBMP_Ngl.png,0.92,,,WheelBMP.jpg,检查目标渲染器颜色与高光，按目标法线约定检查绿通道
+MetalLogo-9,EXT_Enamel_Badge,0.24 0.24 0.24,0.59,0.25,1,MercedesBenzLogoDFS.jpg,,,,,MercedesBenzLogoDFS.jpg,检查目标渲染器颜色与高光
+PlasticBlack-9,EXT_Grille_ABS,0.019 0.022 0.026,0.15,0.32,1,,,,,,,检查目标渲染器颜色与高光
+CarPaint-9,EXT_Paint_Metallic,0.392 0.388 0.376,0.8,0.265,1,,,,,,,原车漆基色，Blender 另设清漆层，游戏调色及清漆另接
+LicPlate-9,EXT_Plate,0.045 0.045 0.045,0.18,0.38,1,PlateDFS.jpg,,,,,PlateDFS.jpg,检查目标渲染器颜色与高光
+Undercarriage-9,EXT_Underbody,0.008 0.01 0.013,0.12,0.75,1,,,,,,,检查目标渲染器颜色与高光
+GlassLights-9,GLS_Cabin_Lights,0.52 0.54 0.56,0.09,0.24,0.59,,,,,,,玻璃分层，确认双面、透明混合和排序
+GlassLights-9,GLS_Display,0.013 0.016 0.022,0.2,0.105,0.043,,,,,,,玻璃分层，确认双面、透明混合和排序
+GlassWinds-8,GLS_Door_Tinted,0.024 0.059 0.073,0.56,0.105,0.18,,,,,,,玻璃分层，确认双面、透明混合和排序
+GlassLights-9,GLS_Lamp_Clear,0.16 0.23 0.3,0.67,0.085,0.122,,,,,,,玻璃分层，确认双面、透明混合和排序
+GlassRedLights-9,GLS_Lamp_Ruby,0.44 0.003 0.007,0.47,0.14,0.48,,,,,,,玻璃分层，确认双面、透明混合和排序
+GlassWinds-9.001 | GlassWinds-9.003,GLS_Masked_Outer,0.012 0.028 0.038,0.47,0.105,0.069,,,,,Winds_Opacity.png,WindsMaskOPC.jpg,玻璃分层，确认双面、透明混合和排序
+Mirror-9,GLS_Mirror,0.79 0.81 0.84,1,0.04,1,,,,,,,玻璃分层，确认双面、透明混合和排序
+GlassWinds-8,GLS_Panorama,0.015 0.037 0.049,0.62,0.1,0.42,,,,,,,玻璃分层，确认双面、透明混合和排序
+GlassLights-9,GLS_Radar_Cover,0.025 0.041 0.06,0.46,0.12,0.115,,,,,,,玻璃分层，确认双面、透明混合和排序
+GlassWinds-9.003,GLS_Rear_Inner,0.021 0.04 0.05,0.46,0.115,0.23,,,,,,,玻璃分层，确认双面、透明混合和排序
+GlassWinds-9.001,GLS_Windscreen_Inner,0.029 0.047 0.06,0.32,0.115,0.038,,,,,,,玻璃分层，确认双面、透明混合和排序
+intLeatherSteeringWheel-9,INT_Airbag,0.026 0.024 0.023,0,0.48,1,,SteeringWheelBMP_Ngl.png,0.86,,,SteeringWheelBMP.jpg,检查目标渲染器颜色与高光，按目标法线约定检查绿通道
+intAluminiumBrushed-9,INT_Brushed_Metal,0.45 0.47 0.48,0.9,0.32,1,AlumBrushedDFS.jpg,,,,,AlumBrushedDFS.jpg,检查目标渲染器颜色与高光
+intPlasticRed-9,INT_Buckle,0.49 0.009 0.006,0.02,0.52,1,,,,,,,检查目标渲染器颜色与高光
+intCarpet-9,INT_Carpet,0.03 0.03 0.03,0,0.83,1,FabricDFS.jpg,,,,,FabricDFS.jpg,检查目标渲染器颜色与高光
+intTexButtons-9,INT_Controls,0.06 0.06 0.06,0.12,0.36,1,InteriorDFS.jpg,,,,,InteriorDFS.jpg,检查目标渲染器颜色与高光
+intTexDevices-9,INT_Display_Static,0.02 0.02 0.02,0.04,0.26,1,InteriorDFS.jpg,,,,,InteriorDFS.jpg,仪表和中控显示为静态原图，需对接动态显示
+intLeatherPerfoBlack-9.001,INT_Grip_Perforated,0.017 0.016 0.015,0,0.45,1,,LeatherPatternBMP_Ngl.png,1,,,LeatherPatternBMP.jpg,检查目标渲染器颜色与高光，按目标法线约定检查绿通道
+intFabricRoof-9,INT_Headliner,0.029 0.029 0.029,0,0.85,1,TopFabricDFS.jpg,TopFabricBMP_Ngl.png,0.65,,,TopFabricDFS.jpg | TopFabricBMP.jpg,检查目标渲染器颜色与高光，按目标法线约定检查绿通道
+intLeatherBlack-9,INT_Leather_Black,0.026 0.024 0.023,0.0,0.47,1,,LeatherBMP_Ngl.png,0.78,,,LeatherBMP.jpg,检查目标渲染器颜色与高光，按目标法线约定检查绿通道
+intLeatherBrown-9,INT_Leather_Saddle,0.245 0.081 0.038,0.0,0.46,1,,LeatherBMP_Ngl.png,0.78,,,LeatherBMP.jpg,检查目标渲染器颜色与高光，按目标法线约定检查绿通道
+intPlasticDkPlain-9,INT_Plastic_Graphite,0.028 0.029 0.031,0.03,0.5,1,,,,,,,检查目标渲染器颜色与高光
+intAluminium-9,INT_Satin_Metal,0.52 0.54 0.56,0.87,0.245,1,,,,,,,检查目标渲染器颜色与高光
+intLeatherPerfoBrown-9,INT_Seat_Perforated,0.228 0.076 0.036,0,0.49,1,,LeatherPatternBMP_Ngl.png,0.88,,,LeatherPatternBMP.jpg,检查目标渲染器颜色与高光，按目标法线约定检查绿通道
+intBelts-9,INT_Seatbelt,0.025 0.025 0.025,0,0.6,1,SeatBeltDFS.jpg,SeatBeltBMP_Ngl.png,0.58,,,SeatBeltDFS.jpg | SeatBeltBMP.jpg,检查目标渲染器颜色与高光，按目标法线约定检查绿通道
+intMetalSpeakers-9,INT_Speaker,0.32 0.32 0.32,0.76,0.36,1,SpeakerDFS.jpg,,,,,SpeakerDFS.jpg,检查目标渲染器颜色与高光
+intStitchesLt-9,INT_Stitch,0.38 0.352 0.32,0.0,0.59,1,,,,,StitchesOPC.jpg,StitchesOPC.jpg,沿原始 UV 平铺缝线遮罩，检查透明排序
+intSteeringStitches-9,INT_Stitch_Wheel,0.16 0.156 0.15,0.0,0.59,1,,,,,StitchesSteeringOPC.jpg,StitchesSteeringOPC.jpg,沿原始 UV 平铺缝线遮罩，检查透明排序
+intPlasticPerforated-9,INT_Vent_Grid,0.048 0.047 0.046,0.15,0.48,1,,GridBMP_Ngl.png,0.95,,,GridBMP.jpg,检查目标渲染器颜色与高光，按目标法线约定检查绿通道
+intWood-9,INT_Wood,0.025 0.02 0.02,0.17,0.365,1,WoodDFS.jpg,,,,,WoodDFS.jpg,检查目标渲染器颜色与高光
+PlasticBlackLights-9,LGT_Housing,0.009 0.012 0.018,0.4,0.19,1,,,,,,,静态预览，游戏灯光分组由整合端设置
+ChromeLightsLogoBump-9,LGT_Lens_Signature,0.5 0.53 0.58,1,0.23,1,,MercedesBenzTextBMP_Ngl.png,0.7,,,MercedesBenzTextBMP.jpg,静态预览，游戏灯光分组由整合端设置，按目标法线约定检查绿通道
+HdLightsLens-9,LGT_Projector,0.038 0.081 0.12,0.79,0.095,0.89,,,,,,,静态预览，游戏灯光分组由整合端设置
+LightEmissiveRed-9,LGT_Red_LED,0.84 0.012 0.009,0.27,0.21,1,,,,,,,静态预览，游戏灯光分组由整合端设置
+LightsChromeBMP-9,LGT_Reflector,0.68 0.69 0.71,1,0.155,1,,LightsBMP_Ngl.png,0.8,,,LightsBMP.jpg,静态预览，游戏灯光分组由整合端设置，按目标法线约定检查绿通道
+LightEmissiveWhite-9,LGT_White_LED,0.82 0.91 1,0.28,0.24,1,,,,,,,静态预览，游戏灯光分组由整合端设置
+Aluminum-9,TRIM_Aluminium,0.58 0.6 0.63,0.93,0.265,1,,,,,,,检查目标渲染器颜色与高光
+PlasticBlack-9,TRIM_BlackABS,0.02 0.023 0.026,0.09,0.4,1,,,,,,,检查目标渲染器颜色与高光
+Chrome-9,TRIM_Chrome,0.7 0.72 0.74,1,0.15,1,,,,,,,检查目标渲染器颜色与高光
+MetalDark-9,TRIM_Metal_Dark,0.052 0.058 0.066,0.85,0.26,1,,,,,,,检查目标渲染器颜色与高光
+Rubber-9,TRIM_Rubber,0.011 0.013 0.014,0,0.61,1,,,,,,,检查目标渲染器颜色与高光
+WheelMetalBlack-9,WHL_Graphite,0.073 0.08 0.092,0.83,0.248,1,,,,,,,检查目标渲染器颜色与高光
+WheelAluminium-9,WHL_Machined_Face,0.64 0.655 0.675,0.96,0.23,1,,,,,,,检查目标渲染器颜色与高光
+MetalLogo-9,WHL_Star_Enamel,0.295 0.3 0.32,0.55,0.259,1,MercedesBenzLogoDFS.jpg,,,,,MercedesBenzLogoDFS.jpg,检查目标渲染器颜色与高光
+WheelPlasticBlack-9,WHL_Trim,0.013 0.015 0.017,0.23,0.45,1,,,,,,,检查目标渲染器颜色与高光
+WheelTireBump-9,WHL_Tyre,0.0205 0.021 0.022,0.0,0.57,1,,WheelBMP_Ngl.png,1.0,Tire_Roughness.png,,WheelBMP.jpg | TireSpecaREF.jpg,检查目标渲染器颜色与高光，按目标法线约定检查绿通道

@@ -1,0 +1,518 @@
+{
+  "asset": "GLC2020",
+  "revision": "R01",
+  "coordinate_space": "Blender world, neutral pose",
+  "length_unit": "m",
+  "forward": [
+    0,
+    -1,
+    0
+  ],
+  "left": [
+    1,
+    0,
+    0
+  ],
+  "up": [
+    0,
+    0,
+    1
+  ],
+  "rotation_convention": "Right hand. Positive X roll moves toward -Y. World axis is given at rest. Front wheel roll axis is rotated by its steer parent.",
+  "donor_fitted": false,
+  "pivots": [
+    {
+      "object": "CTRL_FL_Roll",
+      "role": "wheel_roll",
+      "parent": "CTRL_FL_Steer",
+      "origin_m": [
+        0.8120242059,
+        -1.4979351759,
+        0.3632835746
+      ],
+      "axis_unit": [
+        1,
+        0,
+        0
+      ],
+      "local_axis": "X",
+      "estimated": false,
+      "method": "轮胎同心截面与外包围盒定中心，轮毂外圈拟合后同轴。轴线来自轮圈平面法向，按统一 +X 记号。"
+    },
+    {
+      "object": "CTRL_FL_Steer",
+      "role": "front_steer",
+      "parent": "GLC2020",
+      "origin_m": [
+        0.8120242059,
+        -1.4979351759,
+        0.3632835746
+      ],
+      "axis_unit": [
+        0,
+        0,
+        1
+      ],
+      "local_axis": "Z",
+      "estimated": true,
+      "method": "用轮心处的世界竖直轴检查转向。原件无主销倾角或后倾角数据。"
+    },
+    {
+      "object": "CTRL_FR_Roll",
+      "role": "wheel_roll",
+      "parent": "CTRL_FR_Steer",
+      "origin_m": [
+        -0.8120544255,
+        -1.4971510768,
+        0.3633125573
+      ],
+      "axis_unit": [
+        1,
+        0,
+        0
+      ],
+      "local_axis": "X",
+      "estimated": false,
+      "method": "轮胎同心截面与外包围盒定中心，轮毂外圈拟合后同轴。轴线来自轮圈平面法向，按统一 +X 记号。"
+    },
+    {
+      "object": "CTRL_FR_Steer",
+      "role": "front_steer",
+      "parent": "GLC2020",
+      "origin_m": [
+        -0.8120544255,
+        -1.4971510768,
+        0.3633125573
+      ],
+      "axis_unit": [
+        0,
+        0,
+        1
+      ],
+      "local_axis": "Z",
+      "estimated": true,
+      "method": "用轮心处的世界竖直轴检查转向。原件无主销倾角或后倾角数据。"
+    },
+    {
+      "object": "CTRL_RL_Roll",
+      "role": "wheel_roll",
+      "parent": "GLC2020",
+      "origin_m": [
+        0.8120783269,
+        1.3576540947,
+        0.3632837236
+      ],
+      "axis_unit": [
+        1,
+        0,
+        0
+      ],
+      "local_axis": "X",
+      "estimated": false,
+      "method": "轮胎同心截面与外包围盒定中心，轮毂外圈拟合后同轴。轴线来自轮圈平面法向，按统一 +X 记号。"
+    },
+    {
+      "object": "CTRL_RR_Roll",
+      "role": "wheel_roll",
+      "parent": "GLC2020",
+      "origin_m": [
+        -0.8120544255,
+        1.3584380746,
+        0.3633125573
+      ],
+      "axis_unit": [
+        1,
+        0,
+        0
+      ],
+      "local_axis": "X",
+      "estimated": false,
+      "method": "轮胎同心截面与外包围盒定中心，轮毂外圈拟合后同轴。轴线来自轮圈平面法向，按统一 +X 记号。"
+    },
+    {
+      "object": "SteeringWheel",
+      "role": "steering_wheel",
+      "parent": "Column_Axis",
+      "origin_m": [
+        0.3699999369,
+        -0.3969505176,
+        0.9803669781
+      ],
+      "axis_unit": [
+        0.0,
+        0.9396926207859084,
+        0.3420201433256687
+      ],
+      "local_axis": "Y",
+      "estimated": false,
+      "method": "方向盘中心饰圈和转向柱端面拟合，仰角 20°。旋转 SteeringWheel 本地 Y，保留父对象 Column_Axis 的倾角。"
+    }
+  ],
+  "wheels": {
+    "FL": {
+      "source_wheel": "WheelFrLeft",
+      "source_emblem": "WheelFrLeft001",
+      "source_caliper": "BrakeFrLeft",
+      "source_bounds_center_mm": [
+        812.024,
+        -1497.935,
+        363.284
+      ],
+      "source_unrounded_mm": [
+        812.0242059230804,
+        -1497.935175895691,
+        363.28357458114624
+      ],
+      "roll_object": "CTRL_FL_Roll",
+      "steer_object": "CTRL_FL_Steer",
+      "rolling_meshes": [
+        "FL_Tire",
+        "FL_Rim",
+        "FL_CenterCap",
+        "FL_CapBase",
+        "FL_BrakeDisc"
+      ],
+      "nonrolling_meshes": [
+        "FL_Caliper",
+        "FL_Upright"
+      ],
+      "tire_unchanged": true,
+      "measured_rim_center_before_yz_mm": [
+        -1497.5985337047962,
+        358.52199473335645
+      ],
+      "measured_disc_center_before_yz_mm": [
+        -1497.660574931947,
+        358.5930264027661
+      ],
+      "measured_emblem_bbox_before_yz_mm": [
+        -1497.7017641067505,
+        358.6760461330414
+      ],
+      "measured_barrel_center_before_yz_mm": [
+        -1497.5668612531197,
+        358.6107893881192
+      ],
+      "fitted_centers_after_yz_mm": [
+        -1497.935175895691,
+        363.28357458114624
+      ],
+      "rim_tire_initial_eccentricity_mm": 4.77346526242396,
+      "internal_translation_mm": {
+        "rim": [
+          0.0,
+          -0.3366421908947359,
+          4.76157984778979
+        ],
+        "barrel": [
+          0.0,
+          -0.36831464257124935,
+          4.672785193027039
+        ],
+        "cap": [
+          0.0,
+          -0.2992214645803415,
+          4.629231906265318
+        ],
+        "disc": [
+          0.0,
+          -0.27460096374397835,
+          4.690548178380141
+        ],
+        "caliper": [
+          0.0,
+          -0.27460096374397835,
+          4.690548178380141
+        ]
+      },
+      "measured_emblem_boundary_circle_yz_mm": [
+        -1497.6359544311106,
+        358.6543426748809
+      ],
+      "emblem_fit": "60 outer boundary vertices, least-squares circle in YZ"
+    },
+    "FR": {
+      "source_wheel": "WheelFrRight",
+      "source_emblem": "WheelFrLeft004",
+      "source_caliper": "BrakeFrRight",
+      "source_bounds_center_mm": [
+        -812.054,
+        -1497.151,
+        363.313
+      ],
+      "source_unrounded_mm": [
+        -812.0544254779816,
+        -1497.1510767936707,
+        363.3125573396683
+      ],
+      "roll_object": "CTRL_FR_Roll",
+      "steer_object": "CTRL_FR_Steer",
+      "rolling_meshes": [
+        "FR_Tire",
+        "FR_Rim",
+        "FR_CenterCap",
+        "FR_CapBase",
+        "FR_BrakeDisc"
+      ],
+      "nonrolling_meshes": [
+        "FR_Caliper",
+        "FR_Upright"
+      ],
+      "tire_unchanged": true,
+      "measured_rim_center_before_yz_mm": [
+        -1497.598525684467,
+        364.72154000160424
+      ],
+      "measured_disc_center_before_yz_mm": [
+        -1497.6605654708924,
+        364.7925691314475
+      ],
+      "measured_emblem_bbox_before_yz_mm": [
+        -1497.701644897461,
+        364.91750180721283
+      ],
+      "measured_barrel_center_before_yz_mm": [
+        -1497.566853279254,
+        364.81033021391033
+      ],
+      "fitted_centers_after_yz_mm": [
+        -1497.1510767936707,
+        363.3125573396683
+      ],
+      "rim_tire_initial_eccentricity_mm": 1.478324271434043,
+      "internal_translation_mm": {
+        "rim": [
+          0.0,
+          0.447448890796295,
+          -1.4089826619359656
+        ],
+        "barrel": [
+          0.0,
+          0.4157764855833648,
+          -1.4977728742420595
+        ],
+        "cap": [
+          0.0,
+          0.6163986861199646,
+          -1.5832596290850915
+        ],
+        "disc": [
+          0.0,
+          0.5094886772217251,
+          -1.4800117917792477
+        ],
+        "caliper": [
+          0.0,
+          0.5094886772217251,
+          -1.4800117917792477
+        ]
+      },
+      "measured_emblem_boundary_circle_yz_mm": [
+        -1497.7674754797906,
+        364.89581696875337
+      ],
+      "emblem_fit": "60 outer boundary vertices, least-squares circle in YZ"
+    },
+    "RL": {
+      "source_wheel": "WheelRearLeft",
+      "source_emblem": "WheelFrLeft002",
+      "source_caliper": "BrakeRearLeft",
+      "source_bounds_center_mm": [
+        812.078,
+        1357.654,
+        363.284
+      ],
+      "source_unrounded_mm": [
+        812.0783269405365,
+        1357.654094696045,
+        363.2837235927582
+      ],
+      "roll_object": "CTRL_RL_Roll",
+      "steer_object": null,
+      "rolling_meshes": [
+        "RL_Tire",
+        "RL_Rim",
+        "RL_CenterCap",
+        "RL_CapBase",
+        "RL_BrakeDisc"
+      ],
+      "nonrolling_meshes": [
+        "RL_Caliper",
+        "RL_Upright"
+      ],
+      "tire_unchanged": true,
+      "measured_rim_center_before_yz_mm": [
+        1357.9907428371505,
+        364.7217001912094
+      ],
+      "measured_disc_center_before_yz_mm": [
+        1357.928708589897,
+        364.7927170786908
+      ],
+      "measured_emblem_bbox_before_yz_mm": [
+        1358.0793142318726,
+        364.91750180721283
+      ],
+      "measured_barrel_center_before_yz_mm": [
+        1358.0224212994144,
+        364.8104792255223
+      ],
+      "fitted_centers_after_yz_mm": [
+        1357.654094696045,
+        363.2837235927582
+      ],
+      "rim_tire_initial_eccentricity_mm": 1.4768577008646164,
+      "internal_translation_mm": {
+        "rim": [
+          0.0,
+          -0.3366481411055702,
+          -1.4379765984512005
+        ],
+        "barrel": [
+          0.0,
+          -0.3683266033694963,
+          -1.5267556327640932
+        ],
+        "cap": [
+          0.0,
+          -0.49102986384264113,
+          -1.6120889202642843
+        ],
+        "disc": [
+          0.0,
+          -0.2746138938521199,
+          -1.508993485932649
+        ],
+        "caliper": [
+          0.0,
+          -0.2746138938521199,
+          -1.508993485932649
+        ]
+      },
+      "measured_emblem_boundary_circle_yz_mm": [
+        1358.1451245598876,
+        364.89581251302246
+      ],
+      "emblem_fit": "60 outer boundary vertices, least-squares circle in YZ"
+    },
+    "RR": {
+      "source_wheel": "WheelRearRight",
+      "source_emblem": "WheelFrLeft003",
+      "source_caliper": "BrakeRearRight",
+      "source_bounds_center_mm": [
+        -812.054,
+        1358.438,
+        363.313
+      ],
+      "source_unrounded_mm": [
+        -812.0544254779816,
+        1358.4380745887756,
+        363.3125573396683
+      ],
+      "roll_object": "CTRL_RR_Roll",
+      "steer_object": null,
+      "rolling_meshes": [
+        "RR_Tire",
+        "RR_Rim",
+        "RR_CenterCap",
+        "RR_CapBase",
+        "RR_BrakeDisc"
+      ],
+      "nonrolling_meshes": [
+        "RR_Caliper",
+        "RR_Upright"
+      ],
+      "tire_unchanged": true,
+      "measured_rim_center_before_yz_mm": [
+        1357.9906256979793,
+        364.72154000160424
+      ],
+      "measured_disc_center_before_yz_mm": [
+        1357.928585911554,
+        364.7925691314475
+      ],
+      "measured_emblem_bbox_before_yz_mm": [
+        1357.8858375549316,
+        365.0833070278168
+      ],
+      "measured_barrel_center_before_yz_mm": [
+        1358.0222981031923,
+        364.81033021391033
+      ],
+      "fitted_centers_after_yz_mm": [
+        1358.4380745887756,
+        363.3125573396683
+      ],
+      "rim_tire_initial_eccentricity_mm": 1.478324271434043,
+      "internal_translation_mm": {
+        "rim": [
+          0.0,
+          0.447448890796295,
+          -1.4089826619359656
+        ],
+        "barrel": [
+          0.0,
+          0.4157764855833648,
+          -1.4977728742420595
+        ],
+        "cap": [
+          0.0,
+          0.6180664909691131,
+          -1.7490503423212544
+        ],
+        "disc": [
+          0.0,
+          0.5094886772217251,
+          -1.4800117917792477
+        ],
+        "caliper": [
+          0.0,
+          0.5094886772217251,
+          -1.4800117917792477
+        ]
+      },
+      "measured_emblem_boundary_circle_yz_mm": [
+        1357.8200080978065,
+        365.0616076819895
+      ],
+      "emblem_fit": "60 outer boundary vertices, least-squares circle in YZ"
+    }
+  },
+  "steering_measurement": {
+    "original_object_origin_mm": [
+      10.001038551330566,
+      1362.2647705078125,
+      433.76513671875
+    ],
+    "emblem_center_mm": [
+      369.9999368853039,
+      -296.6759140844698,
+      1016.8639489897976
+    ],
+    "measured_axis_degrees_above_horizontal": 19.99971297751713,
+    "column_end_normal": [
+      2.8249555919437583e-07,
+      0.9396928838816498,
+      0.3420194204750793
+    ],
+    "column_plane_samples": 80,
+    "airbag_plane_axis": [
+      1.1140444493602436e-06,
+      0.9396943341191171,
+      0.34201543594286515
+    ],
+    "hub_ring_sample_count": 40,
+    "radial_residual_mm": 0.001958209720453189
+  },
+  "test_degrees": {
+    "roll": 90,
+    "steer": [
+      -25,
+      25
+    ],
+    "steering_wheel": [
+      -90,
+      90
+    ]
+  }
+}
