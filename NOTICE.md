@@ -6,6 +6,6 @@
 
 建议署名方式
 
-> 2020 Mercedes-Benz GLC，整理发布 Deepsleep114，https://github.com/Deepsleep114/glc-2020-mod ，CC BY-NC 4.0。
+> 2020 Mercedes-Benz GLC，整理发布 Deepsleep114，https://github.com/Deepsleep114/glc-2020-for-mod ，CC BY-NC 4.0。
 
 许可仅涵盖发布者有权许可的内容。品牌名称和标志归各自权利人所有。本项目为非官方作品。

@@ -2,7 +2,7 @@
 
 为游戏 MOD 准备的低面数 2020 款 GLC 模型。
 
-**[下载优化版 · 94.8 MiB](https://github.com/Deepsleep114/glc-2020-mod/releases/download/r01/GLC2020-Mod-LOD0-R01.zip)**　·　[高精度原版](https://github.com/Deepsleep114/glc-2020-high-poly)　·　[360° 视频](media/GLC2020-360.mp4)　·　[使用许可](#许可)
+**[下载优化版 · 94.8 MiB](https://github.com/Deepsleep114/glc-2020-for-mod/releases/download/r01/GLC2020-Mod-LOD0-R01.zip)**　·　[高精度原版](https://github.com/Deepsleep114/glc-2020-high-poly)　·　[360° 视频](media/GLC2020-360.mp4)　·　[使用许可](#许可)
 
 ![银色 GLC 前侧视图](images/01-front.jpg)
 
@@ -12,7 +12,7 @@
 
 [![2020 款 GLC 环绕预览](media/GLC2020-turntable.webp)](media/GLC2020-360.mp4)
 
-[下载 1080p 完整视频](https://github.com/Deepsleep114/glc-2020-mod/releases/download/r01/GLC2020-360.mp4)　·　12 秒　·　30 帧/秒
+[下载 1080p 完整视频](https://github.com/Deepsleep114/glc-2020-for-mod/releases/download/r01/GLC2020-360.mp4)　·　12 秒　·　30 帧/秒
 
 ## 优化版参数
 
